@@ -1,0 +1,7 @@
+{"level": 3, "use": "personal", "core": "status of Northern line and Victoria line (good service or the disruption type), the disruption reason, worst status first", "asked": "none", "theme": null, "manner": null, "play": false, "build": "rates",
+"ideas": [
+{"name": "Two line bands", "body": "split: one band per line, line name over status word, reason below in wide and large", "move": "split", "holds": "each band holds one line's status, its tone shows good or disrupted", "own": false, "ground": "#F4F1EA, #E6E1D6, #1F4FD8 | dark #15171C, #23262E, #8FB1FF", "rows": "name 15 semibold, status 20 bold, reason 13", "fit": 5},
+{"name": "Track lanes", "body": "split: one lane per line, a solid bar for good service, a broken bar where disrupted", "move": "lane", "holds": "bar solid or broken shows the status", "own": false, "ground": "#EEF2F7, #DCE3ED, #D7263D | dark #12161C, #1F2630, #FF6B7A", "rows": "name over lane over status", "fit": 3},
+{"name": "Status chips", "body": "list: each line a row with a colored status word and dot", "move": "colors", "holds": "dot color plus word shows status", "own": false, "ground": "#FFFFFF, #F0F0F0, #0B6E4F | dark #101312, #1E2321, #5FD3A8", "rows": "dot, name, status at end", "fit": 4},
+{"name": "Plain status", "body": "count: hero says all good or how many lines disrupted, one box lists both lines", "move": "split", "holds": "hero word is overall status, box holds per-line words", "own": false, "ground": "#F7F7F5, #E9E9E4, #333333 | dark #141414, #222222, #DDDDDD", "rows": "name, status", "fit": 3, "calm": true}
+]}
